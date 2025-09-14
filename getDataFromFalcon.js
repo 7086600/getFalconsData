@@ -152,8 +152,9 @@ function fetchDataFromFalcon() {
     });
 
     if (dataExists) {
+      sheetLoad.getRange(1, 2).setValue('Already exists! ' + roundId);
+      Utilities.sleep(2000)
       Logger.log('Data already exists for deliveryDate: ' + deliveryDate + ', roundId: ' + roundId);
-      sheetLoad.getRange(1, 2).setValue('Complete! ' + roundId);
       continue; // Skip fetching data if it already exists
     }
 
