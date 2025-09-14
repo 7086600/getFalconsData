@@ -153,7 +153,7 @@ function fetchDataFromFalcon() {
 
     if (dataExists) {
       sheetLoad.getRange(1, 2).setValue('Already exists! ' + roundId);
-      Utilities.sleep(2000)
+      Utilities.sleep(5000)
       Logger.log('Data already exists for deliveryDate: ' + deliveryDate + ', roundId: ' + roundId);
       continue; // Skip fetching data if it already exists
     }
